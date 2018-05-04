@@ -1,3 +1,3 @@
 Welcome to the bash-world wiki!
 
-# Debug Bash script
+### [Debug Bash Script](https://github.com/sunnyzds/bash-world/wiki/Debug-Bash-script)
